@@ -1,0 +1,314 @@
+* {
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family: Arial;
+}
+
+html{
+  scroll-behavior:smooth;
+}
+
+body{
+  background:#fff;
+}
+
+/* NAVBAR */
+.navbar{
+  position:fixed;
+  width:100%;
+  top:0;
+  z-index:1000;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding:20px 80px;
+  background:rgba(255,255,255,0.95);
+  backdrop-filter:blur(10px);
+}
+
+.logo-section{
+  display:flex;
+  align-items:center;
+  gap:10px;
+}
+
+.logo-img{
+  width:50px;
+}
+
+.nav-links{
+  display:flex;
+  gap:30px;
+}
+
+.nav-links a{
+  text-decoration:none;
+  color:#5a2d1d;
+  font-weight:600;
+}
+
+.nav-buttons{
+  display:flex;
+  gap:15px;
+}
+
+.call-btn,
+.whatsapp-btn-nav{
+  padding:12px 20px;
+  border-radius:30px;
+  text-decoration:none;
+  color:white;
+}
+
+.call-btn{
+  background:#3b1f1f;
+}
+
+.whatsapp-btn-nav{
+  background:#25D366;
+}
+
+/* HERO */
+.hero{
+  height:100vh;
+  background:url("https://images.unsplash.com/photo-1505693416388-ac5ce068fe85")
+  center/cover no-repeat;
+  position:relative;
+}
+
+.hero-overlay{
+  background:rgba(0,0,0,0.55);
+  height:100%;
+  display:flex;
+  align-items:center;
+  padding-left:100px;
+}
+
+.hero-content{
+  color:white;
+  max-width:700px;
+}
+
+.hero-tag{
+  color:#d4a373;
+  font-size:20px;
+}
+
+.hero h1{
+  font-size:80px;
+  margin:20px 0;
+}
+
+.hero h1 span{
+  color:#d4a373;
+}
+
+.hero p{
+  font-size:22px;
+  line-height:1.6;
+}
+
+.hero-buttons{
+  margin-top:30px;
+  display:flex;
+  gap:20px;
+}
+
+.whatsapp-main,
+.package-btn{
+  padding:16px 30px;
+  text-decoration:none;
+  border-radius:30px;
+  color:white;
+  transition:0.4s;
+}
+
+.whatsapp-main{
+  background:#25D366;
+}
+
+.package-btn{
+  border:2px solid white;
+}
+
+.whatsapp-main:hover,
+.package-btn:hover{
+  transform:scale(1.08);
+}
+
+.hero-stats{
+  display:flex;
+  gap:40px;
+  margin-top:50px;
+}
+
+/* SECTION */
+.section{
+  padding:100px 80px;
+  text-align:center;
+}
+
+.section h2{
+  font-size:50px;
+  margin-bottom:50px;
+  color:#3b1f1f;
+}
+
+/* SERVICES */
+.service-grid{
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:30px;
+}
+
+.service-card{
+  background:white;
+  border-radius:20px;
+  overflow:hidden;
+  box-shadow:0 10px 30px rgba(0,0,0,0.1);
+  transition:0.5s;
+}
+
+.service-card img{
+  width:100%;
+  height:250px;
+  object-fit:cover;
+}
+
+.service-card:hover{
+  transform:translateY(-10px);
+}
+
+/* WHY */
+.why-grid{
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:30px;
+}
+
+.why-card{
+  padding:40px;
+  background:#faf7f2;
+  border-radius:20px;
+  transition:0.5s;
+}
+
+.why-card:hover{
+  transform:scale(1.05);
+}
+
+/* PACKAGES */
+.package-grid{
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:30px;
+}
+
+.package-card{
+  padding:40px;
+  border-radius:20px;
+  box-shadow:0 10px 30px rgba(0,0,0,0.1);
+}
+
+.featured{
+  background:#3b1f1f;
+  color:white;
+  transform:scale(1.05);
+}
+
+/* GALLERY */
+.gallery-slider{
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  gap:20px;
+}
+
+.gallery-slider img{
+  width:70%;
+  height:500px;
+  object-fit:cover;
+  border-radius:20px;
+}
+
+.gallery-slider button{
+  padding:20px;
+  border:none;
+  border-radius:50%;
+  cursor:pointer;
+}
+
+/* TESTIMONIAL */
+.testimonial-grid{
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:30px;
+}
+
+.testimonial-card{
+  padding:30px;
+  box-shadow:0 10px 30px rgba(0,0,0,0.1);
+  border-radius:20px;
+}
+
+/* PROCESS */
+.process-grid{
+  display:grid;
+  grid-template-columns:repeat(6,1fr);
+  gap:20px;
+}
+
+.process-card{
+  padding:20px;
+}
+
+.process-card span{
+  background:#3b1f1f;
+  color:white;
+  width:50px;
+  height:50px;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  border-radius:50%;
+  margin:auto;
+}
+
+/* CONTACT */
+.contact-section{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  padding:100px;
+  background:#2b1810;
+  color:white;
+}
+
+.contact-right{
+  background:white;
+  padding:40px;
+  border-radius:20px;
+}
+
+.contact-right input,
+.contact-right textarea{
+  width:100%;
+  padding:15px;
+  margin-bottom:20px;
+}
+
+.contact-right button{
+  width:100%;
+  padding:15px;
+  background:#d4a373;
+  color:white;
+  border:none;
+}
+
+/* FOOTER */
+.footer{
+  background:black;
+  color:white;
+  text-align:center;
+  padding:40px;
+}
